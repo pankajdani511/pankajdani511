@@ -1,5 +1,5 @@
 # 💫 About Me:
-  I'm a Computer Science student passionate about Full Stack Development and problem-solving.<br><br>💻 Currently building responsive web applications using HTML, CSS, JavaScript, React, and MySQL.<br><br>🚀 Currently learning Node.js, Express.js, and backend development to become a Full Stack Developer.<br><br>📚 I enjoy solving Data Structures & Algorithms (DSA) problems in C++ and continuously improving my development skills.
+  I'm a BCA final year student passionate about Full Stack Development and problem-solving.<br><br>💻 Currently building responsive web applications using HTML, CSS, JavaScript, React, and MySQL.<br><br>🚀 Currently learning Node.js, Express.js, and backend development to become a Full Stack Developer.<br><br>📚 I enjoy solving Data Structures & Algorithms (DSA) problems in C++ and continuously improving my development skills.
 
 
 ## 🌐 Socials:
